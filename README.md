@@ -71,9 +71,11 @@ APB-SPI-Master-Controller/
 │
 ├── docs/
 │   └── images/
-│       ├── overview.webp
-│       ├── apb_transactions.webp
-│       └── spi_transfer.webp
+│       ├── APB transactions1.png
+│       ├── APB transactions2.png
+│       ├── Overview waveform1.png
+│       ├── Overview waveform2.png
+│       └── SPI transfer.png
 │
 ├── .gitignore
 └── README.md
@@ -138,21 +140,33 @@ The APB-to-SPI Master Controller was simulated using QuestaSim. The following wa
 
 ### 1. Complete APB-to-SPI Waveform
 
-The overview waveform shows the APB interface signals and SPI interface signals during the simulation.
+The overview waveforms show the APB and SPI interface signals during the simulation.
 
-![Complete APB-to-SPI Waveform](docs/images/Overview waveform1.png)
+**Overview Waveform 1**
+
+![Overview Waveform 1](docs/images/Overview%20waveform1.png)
+
+**Overview Waveform 2**
+
+![Overview Waveform 2](docs/images/Overview%20waveform2.png)
 
 ### 2. APB Write and Read Transactions
 
-The waveform demonstrates APB write and read operations, including address, control, write data, read data, and ready signals.
+The following waveforms demonstrate APB write and read operations, including address, control, write data, read data, and ready signals.
 
-![APB Write and Read Transactions](docs/images/apb_transactions1.webp)
+**APB Transactions 1**
+
+![APB Transactions 1](docs/images/APB%20transactions1.png)
+
+**APB Transactions 2**
+
+![APB Transactions 2](docs/images/APB%20transactions2.png)
 
 ### 3. SPI Master Data Transfer
 
 The waveform illustrates SPI communication through the slave-select signal, serial clock, MOSI, and MISO signals.
 
-![SPI Master Transfer](docs/images/spi_transfer.webp)
+![SPI Transfer](docs/images/SPI%20transfer.png)
 
 ## Lint Analysis
 
@@ -208,4 +222,4 @@ The project provides practical experience in RTL design, digital system integrat
 
 ---
 
-**Note:** This repository contains the RTL implementation, testbench, project configuration, simulation waveforms, lint reports, synthesis script, and generated netlists. Tool-specific execution may require licensed software and external technology libraries.
+**Note:** This repository contains the RTL implementation, testbench, project configuration, QuestaSim simulation waveforms, lint reports, synthesis script, and generated netlists. Tool-specific execution may require licensed software and external technology libraries.

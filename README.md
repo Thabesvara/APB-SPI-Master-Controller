@@ -140,7 +140,7 @@ The APB-to-SPI Master Controller was simulated using QuestaSim. The following wa
 
 The overview waveform shows the APB interface signals and SPI interface signals during the simulation.
 
-![Complete APB-to-SPI Waveform](docs/images/overview1.webp)
+![Complete APB-to-SPI Waveform](docs/images/Overview waveform1.png)
 
 ### 2. APB Write and Read Transactions
 

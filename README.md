@@ -1,6 +1,6 @@
 # APB-to-SPI Master Controller
 
-A Verilog-based design of an **Advanced Peripheral Bus (APB) to Serial Peripheral Interface (SPI) Master Controller**. The project integrates an APB slave interface with SPI clock generation, serial data transfer, and slave-selection control.
+A Verilog-based design of an **Advanced Peripheral Bus (APB) to Serial Peripheral Interface (SPI) Master Controller**. The project integrates an APB slave interface with SPI Master 
 
 ## Project Overview
 

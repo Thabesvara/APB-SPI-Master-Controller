@@ -69,6 +69,12 @@ APB-SPI-Master-Controller/
 │       ├── slave_control_select_netlist.v
 │       └── top_module_netlist.v
 │
+├── docs/
+│   └── images/
+│       ├── overview.webp
+│       ├── apb_transactions.webp
+│       └── spi_transfer.webp
+│
 ├── .gitignore
 └── README.md
 ```
@@ -126,6 +132,28 @@ The project was configured for the Spartan-3 FPGA family.
 
 Open the `.xise` project in Xilinx ISE and use its simulation environment to inspect the testbench and run the behavioral simulation.
 
+## Simulation Results
+
+The APB-to-SPI Master Controller was simulated using QuestaSim. The following waveforms illustrate the APB transactions and SPI communication.
+
+### 1. Complete APB-to-SPI Waveform
+
+The overview waveform shows the APB interface signals and SPI interface signals during the simulation.
+
+![Complete APB-to-SPI Waveform](docs/images/overview1.webp)
+
+### 2. APB Write and Read Transactions
+
+The waveform demonstrates APB write and read operations, including address, control, write data, read data, and ready signals.
+
+![APB Write and Read Transactions](docs/images/apb_transactions1.webp)
+
+### 3. SPI Master Data Transfer
+
+The waveform illustrates SPI communication through the slave-select signal, serial clock, MOSI, and MISO signals.
+
+![SPI Master Transfer](docs/images/spi_transfer.webp)
+
 ## Lint Analysis
 
 The project includes a lint setup and individual reports for the five RTL modules.
@@ -166,6 +194,7 @@ The repository also contains generated netlists under `synthesis/netlist/`.
 ## Tools and Technologies
 
 - Verilog HDL
+- QuestaSim
 - Xilinx ISE Design Suite
 - Synopsys VC Static
 - Synopsys Design Compiler synthesis flow
@@ -179,4 +208,4 @@ The project provides practical experience in RTL design, digital system integrat
 
 ---
 
-**Note:** This repository contains the RTL implementation, testbench, project configuration, lint reports, synthesis script, and generated netlists. Tool-specific execution may require licensed software and external technology libraries.
+**Note:** This repository contains the RTL implementation, testbench, project configuration, simulation waveforms, lint reports, synthesis script, and generated netlists. Tool-specific execution may require licensed software and external technology libraries.

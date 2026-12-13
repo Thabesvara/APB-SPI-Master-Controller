@@ -1,0 +1,203 @@
+
+  -----------------------------------------------------------------------------
+  Report Summary
+  -----------------------------------------------------------------------------
+  Product Info
+    Name    : VC Static Master Shell
+    Version : X-2025.06 -- May 29, 2025
+
+  Report Info
+    Created : Sep 02, 2026  08:44:10
+
+    TopLevelModule: apb_slave_interface
+
+  -----------------------------------------------------------------------------
+  Management Summary
+  -----------------------------------------------------------------------------
+  Stage             Family      Fatals    Errors  Warnings     Infos
+  -----             --------  --------  --------  --------  --------
+  LANGUAGE_CHECK    CODING           0         0         0         1
+  STRUCTURAL_CHECK  CODING           0         0         0        14
+  -----             --------  --------  --------  --------  --------
+  Total                              0         0         0        15
+
+
+  -----------------------------------------------------------------------------
+  Tree Summary
+  -----------------------------------------------------------------------------
+  Severity  Stage             Tag                  Count
+  --------  -----             -------------------  -----
+  info      LANGUAGE_CHECK    ReportPortInfo-ML        1
+  info      STRUCTURAL_CHECK  RegInputOutput-ML       14
+  --------  -----             -------------------  -----
+  Total                                               15
+
+
+
+  -----------------------------------------------------------------------------
+  RegInputOutput-ML  (14 infos/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:1
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 69
+  Statement           : assign rd_enb=(!pwrite_i&&(state==enable))?1'b1:1'b0;
+  Signal              : pwrite_i
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:2
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 56
+  Statement           :                 ns1=setup;
+  Signal              : psel_i
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:3
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 45
+  Statement           :             if((psel_i==1'b1)&&(penable_i==1'b1))
+  Signal              : penable_i
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:4
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 232
+  Statement           : assign modf=((!ss_i)&&(mstr_o)&&(modfen)&&(!ssoe))?1'b1:1'b0;
+  Signal              : ss_i
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:5
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 138
+  Statement           :                 if((spi_mode_o==spi_run||spi_mode_o==spi_wait)&&(receive_data_i==1'b1))
+  Signal              : receive_data_i
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:6
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 3
+  Statement           : input pclk,presetn,pwrite_i,psel_i,penable_i,ss_i,receive_data_i,tip_i;
+  Signal              : tip_i
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:7
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 8
+  Statement           : output reg send_data_o,spi_interrupt_request_o;
+  Signal              : spi_interrupt_request_o
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:8
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 7
+  Statement           : output mstr_o,cpol_o,cpha_o,lsbfe_o,spiswai_o,pready_o,pslverr_o;
+  Signal              : pready_o
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:9
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 7
+  Statement           : output mstr_o,cpol_o,cpha_o,lsbfe_o,spiswai_o,pready_o,pslverr_o;
+  Signal              : pslverr_o
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:10
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 128
+  Statement           :                 spi_dr<=pwdata_i;
+  Signal              : pwdata_i[7:0]
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:11
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 10
+  Statement           : output reg [7:0] prdata_o,mosi_data_o;
+  Signal              : prdata_o[7:0]
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:12
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 134
+  Statement           :             if((spi_dr==pwdata_i)&&(spi_dr!=miso_data_i)&&(spi_mode_o==spi_run||spi_mode_o==spi_wait))
+  Signal              : miso_data_i[7:0]
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:13
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 79
+  Statement           :             if(paddr_i==3'b000)
+  Signal              : paddr_i[2:0]
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:14
+  Goal                : lint_rtl
+  FileName            : ./../rtl/api_inter.v
+  LineNumber          : 9
+  Statement           : output [1:0] spi_mode_o;
+  Signal              : spi_mode_o[1:0]
+  Module              : apb_slave_interface
+  DesignObjHierarchy  : apb_slave_interface
+
+  -----------------------------------------------------------------------------
+  ReportPortInfo-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : ReportPortInfo-ML
+  Description   : Port Information for top design unit has been generated. For details see report ReportPortInfo.rpt
+  Violation     : Lint:15
+  Goal          : lint_rtl
+  FileName      : /home2/B132B/ThabesvarA/APB_SPI_2026/project_copy/lint/vcst_rtdb/.internal/spyglass/vc_lint0/apb_slave_interface/VC_GOAL0/spyglass_reports/morelint/ReportPortInfo
+  LineNumber    : 1
+  Statement     : #     Comment          : Report Top Level Module Port Info

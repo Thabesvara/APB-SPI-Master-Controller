@@ -1,0 +1,7 @@
+verilog isim_temp "../../rtl/sl.v"
+verilog isim_temp "../../rtl/shift.v"
+verilog isim_temp "../../rtl/br.v"
+verilog isim_temp "../../rtl/api_inter.v"
+verilog isim_temp "../../rtl/top.v"
+verilog isim_temp "../../rtl/top_tb.v"
+verilog isim_temp "/home/cad/eda/Xilinx-14.7/14.7/ISE_DS/ISE//verilog/src/glbl.v"

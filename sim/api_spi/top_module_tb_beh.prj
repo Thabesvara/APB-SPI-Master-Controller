@@ -1,0 +1,7 @@
+verilog work "../../rtl/sl.v"
+verilog work "../../rtl/shift.v"
+verilog work "../../rtl/br.v"
+verilog work "../../rtl/api_inter.v"
+verilog work "../../rtl/top.v"
+verilog work "../../rtl/top_tb.v"
+verilog work "/home/cad/eda/Xilinx-14.7/14.7/ISE_DS/ISE//verilog/src/glbl.v"

@@ -1,0 +1,74 @@
+# Backup files
+*.bak
+*.swp
+*~
+
+# Simulation generated outputs
+sim/work/
+sim/**/*.log
+sim/**/*.exe
+sim/**/*.wdb
+sim/**/*.wlf
+sim/**/*.vcd
+sim/**/*.fsdb
+sim/**/*.vpd
+sim/**/*.qdb
+sim/**/*.qpg
+sim/**/*.qtl
+
+# Lint generated files
+lint/vcst_rtdb/
+lint/vcst_rtdb.bak/
+lint/.vc_env_*
+lint/.vcstPref
+lint/vcst_command.log
+lint/vcst_session.log*
+lint/*.swp
+
+# Synthesis generated temporary files
+synth/
+*.mr
+*.pvl
+*.syn
+
+# Proprietary technology libraries
+*.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Extensionless generated or duplicate RTL files
+/rtl/api_inter
+/rtl/br
+/rtl/shift
+/rtl/sl
+/rtl/top
+/rtl/top_tb
+
+# Generated Xilinx files
+sim/api_spi/*.exe
+sim/api_spi/*.log
+sim/api_spi/*.xmsgs
+
+# Nested Xilinx generated messages
+sim/**/*.xmsgs
+
+# Xilinx ISim generated simulation database and temporary files
+sim/api_spi/isim/
+sim/api_spi/isim.cmd
+sim/api_spi/isim.log
+sim/api_spi/isim_usage_statistics.html
+sim/api_spi/isim/lockfile
+sim/api_spi/isim/temp/
+sim/api_spi/isim/work/
+sim/api_spi/isim/*.sdb
+sim/api_spi/isim/**/*.sdb
+sim/api_spi/isim/**/*.db
+
+# Xilinx generated files
+sim/api_spi.cr.mti
+sim/api_spi/fuseRelaunch.cmd
+sim/api_spi/xilinxsim.ini
+sim/api_spi/iseconfig/
+sim/api_spi/top_module_summary.html
